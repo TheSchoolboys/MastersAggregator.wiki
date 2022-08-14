@@ -1,4 +1,5 @@
- Объект Order состоит из id, объекта sender (пользователь), объекта  images(объект images состоит из списка url картинок (imageUrl) и описание задания к каждой картинке - imageDescription) 
+ 
+Объект Order состоит из id, объекта sender (пользователь), объекта  images(объект images состоит из списка url картинок (imageUrl) и описание задания к каждой картинке - imageDescription) 
 
 imageUrl, imageDescription- не обязательный параметр 
 {
