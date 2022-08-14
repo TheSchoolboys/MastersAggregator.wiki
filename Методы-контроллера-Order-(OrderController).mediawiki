@@ -51,7 +51,7 @@ body
 Код ответа code="200"  Возвращает id созданного order  
 Код ответа code="400"  User с таким id не существует
  
-### Delete
+### Delete  
 Метод Delete-  [HttpDelete] запрос удаляет Order по его id  
 пример запроса: https://saite.com/Order?idOrder=1
 Код ответа code="200"  "Order {id} Delete" - Order с id успешно удален  
