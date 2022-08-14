@@ -24,17 +24,17 @@ imageUrl, imageDescription- не обязательный параметр
   "id": 1
 }
 
-### GetAll
+## GetAll
 Метод GetAll - Get запрос на получение всех Order, возвращает список всех Order в json формате
 пример запроса:  https://saite.com/order
 
-### GetById
+## GetById
 Метод GetById- Get запрос на получение Order по его id, возвращает Order в json формате
 пример запроса:  https://saite.com/order/0 - получить Order под индекс 0
 Код ответа code="200" возвращает Order в json формате
 Код ответа code="400"> Order с таким id не существует
   
-### Save
+## Save
 Метод Save - HttpPost запрос, добавляет и сохраняет новый Order
 param name="idUser" - это id объекта существующего User
 param name="arrIdImage" - это id объекта существующего images (не обязательный параметр)
@@ -51,7 +51,7 @@ body
 Код ответа code="200"  Возвращает id созданного order  
 Код ответа code="400"  User с таким id не существует
  
-### Delete  
+## Delete  
 Метод Delete-  [HttpDelete] запрос удаляет Order по его id  
 пример запроса: https://saite.com/Order?idOrder=1
 Код ответа code="200"  "Order {id} Delete" - Order с id успешно удален  
