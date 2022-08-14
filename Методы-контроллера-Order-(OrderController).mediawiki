@@ -1,0 +1,59 @@
+# Методы контроллера Order (OrderController)
+Объект Order состоит из id, объекта sender (пользователь), объекта  images(объект images состоит из списка url картинок (imageUrl) и описание задания к каждой картинке - imageDescription) 
+
+imageUrl, imageDescription- не обязательный параметр 
+{
+  "sender": {
+    "userName": "Антон",
+    "userFirstName": "Быстрый",
+    "userPfone": "+745-77-88-111",
+    "id": 1
+  },
+  "images": [
+    {
+      "imageUrl": "https://my-domen.com/conten/images/21325.ipg",
+      "imageDescription": "описание работы: у мен¤ не закрывается окно на фото видно проблему",
+      "id": 1
+    },
+    {
+      "imageUrl": "https://my-domen.com/conten/images/21326.ipg",
+      "imageDescription": "описание работы: перекос окна вид с другой стороны",
+      "id": 2
+    }
+  ],
+  "id": 1
+}
+
+### GetAll
+Метод GetAll - Get запрос на получение всех Order, возвращает список всех Order в json формате
+пример запроса:  https://saite.com/order
+
+### GetById
+Метод GetById- Get запрос на получение Order по его id, возвращает Order в json формате
+пример запроса:  https://saite.com/order/0 - получить Order под индекс 0
+Код ответа code="200" возвращает Order в json формате
+Код ответа code="400"> Order с таким id не существует
+  
+### Save
+Метод Save - HttpPost запрос, добавляет и сохраняет новый Order
+param name="idUser" - это id объекта существующего User
+param name="arrIdImage" - это id объекта существующего images (не обязательный параметр)
+Метод Save создает объект order из уже двух существующих images и User, редактироваться не может (для изменения описания и фото в Order необходимо редактировать объект images) 
+пример Post запроса: https://saite.com/order  
+body 
+{
+  "idUser": 1,
+  "arrIdImage": 0,
+  "arrIdImage": 2,
+  "arrIdImage": 1
+}
+
+Код ответа code="200"  Возвращает id созданного order  
+Код ответа code="400"  User с таким id не существует
+ 
+### Delete
+Метод Delete-  [HttpDelete] запрос удаляет Order по его id  
+пример запроса: https://saite.com/Order?idOrder=1
+Код ответа code="200"  "Order {id} Delete" - Order с id успешно удален  
+Код ответа code="400" "Order {id} does not exist" - Order с таким id не существует
+  
