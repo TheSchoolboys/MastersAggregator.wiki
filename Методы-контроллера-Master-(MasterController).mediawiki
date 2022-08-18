@@ -1,0 +1,51 @@
+Объект Master имеет свойства Id, MastersName, IsActive(активный или неактивный статус).
+
+Пример объекта "Master":
+    {"mastersName": "Name",
+    "isActive": true,
+    "id": 0}
+
+
+
+ GetAll
+Метод GetAll - GET запрос на получение списка всех объектов типа "Master", возвращает список в JSON формате.
+
+Пример запроса: https://localhost:7004/Master/masters
+
+
+ GetById
+Метод GetById - GET запрос на получение Master по его id, возвращает Master в JSON формате.
+
+
+Пример запроса:  https://localhost:7004/Master/0 - получить Master под индексом 0.
+
+
+Код ответа code="200" возвращает Master в JSON формате.
+
+Код ответа code="400"> Master с таким id не существует.
+
+
+ GetByCondition
+
+Метод GetByCondition - GET запрос на получение списка Master по их состоянию(false или true), возвращает список в JSON формате.
+
+Пример запроса: https://localhost:7004/Master/true - получить список Master с состоянием true.
+
+Код ответа code="200" возвращает список Master по их состоянию в JSON формате.
+
+Код ответа code="404" Master с таким состоянием не существует.
+
+ ChangeCondition
+
+Метод ChangeCondition - POST запрос на изменения состояния объекта Master, возвращает OkResult.
+
+Пример запроса: https://localhost:7004/Master/ChangeCondition?MastersName=Name&IsActive=true&Id=0
+
+Код ответа code="200" изменяет состояние Master.
+
+Код ответа code="400" Объект Master не является валидным.
+
+
+
+
+
