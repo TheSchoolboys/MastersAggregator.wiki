@@ -1,26 +1,44 @@
  
 Объект Order состоит из id, объекта sender (пользователь), объекта  images(объект images состоит из списка url картинок (imageUrl) и описание задания к каждой картинке - imageDescription)  
-{
+[
+  {
     "sender": {
-      "userName": "Антон",
-      "userFirstName": "Быстрый",
-      "userPfone": "+745-77-88-111",
-      "id": 1
+      "name": "Alex",
+      "firstName": "Александр",
+      "pfone": null,
+      "id": 3
     },
     "images": [
       {
-        "imageUrl": "https://my-domen.com/conten/images/21325.ipg",
-        "imageDescription": "описание работы: у меня не закрывается окно на фото видно проблему",
-        "id": 1
-      },
-      {
-        "imageUrl": "https://my-domen.com/conten/images/21326.ipg",
-        "imageDescription": "описание работы: перекос окна вид с другой стороны",
-        "id": 2
+        "imageUrl": "https://avatarko.ru/img/kartinka/15/zhivotnye_kot_prikol_14384.jpg",
+        "imageDescription": "хирург тут уже не поможет",
+        "id": 3
       }
     ],
     "id": 1
+  },
+  {
+    "sender": {
+      "name": "DenisKA",
+      "firstName": "FererKAAA",
+      "pfone": "Null",
+      "id": 9
+    },
+    "images": [
+      {
+        "imageUrl": "\"https://avatarko.ru/img/kartinka/2/zhivotnye_kot_sobaka_p_1765.jpg\"",
+        "imageDescription": "а здесь нужна помощь самому хирургу",
+        "id": 4
+      },
+      {
+        "imageUrl": "https://avatarko.ru/img/kartinka/15/zhivotnye_kot_prikol_14384.jpg",
+        "imageDescription": "хирург тут уже не поможет",
+        "id": 3
+      }
+    ],
+    "id": 14
   }
+]
 
 GetOrders
 Метод GetOrders - Get запрос на получение всех Order, возвращает список всех Order в json формате
@@ -40,20 +58,24 @@ param name="order" - это объекта order
 {
   "id": 0,
   "sender": {
-    "id": 0,
-    "userName": "string",
-    "userFirstName": "string",
-    "userPfone": "string"
+    "id": 9,
+    "name": "string",
+    "firstName": "string",
+    "pfone": "string"
   },
   "images": [
     {
-      "id": 0,
+      "id": 4,
+      "imageUrl": "string",
+      "imageDescription": "string"
+    },
+    {
+      "id": 3,
       "imageUrl": "string",
       "imageDescription": "string"
     }
   ]
 }
-
 Код ответа code="204"  ничего не возвращает ответ ок  
 Код ответа code="400"  Order с таким индексом уже существует 
  
